@@ -1,0 +1,44 @@
+services:
+  nginx:
+    ports:
+      - "4001:80"
+
+  php:
+    secrets:
+      - db_password
+      - db_user
+      - db_name
+
+  mysql:
+    environment:
+      MYSQL_ROOT_PASSWORD_FILE: /run/secrets/db_root_password
+      MYSQL_DATABASE_FILE: /run/secrets/db_name
+      MYSQL_USER_FILE: /run/secrets/db_user
+      MYSQL_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_root_password
+      - db_password
+      - db_user
+      - db_name
+
+  phpmyadmin:
+    ports:
+      - "6001:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      PMA_USER_FILE: /run/secrets/db_user
+      PMA_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_user
+      - db_password
+
+secrets:
+  db_root_password:
+    file: ./db_root_password.txt
+  db_password:
+    file: ./db_password.txt
+  db_user:
+    file: ./db_user.txt
+  db_name:
+    file: ./db_name.txt
