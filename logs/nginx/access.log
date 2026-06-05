@@ -6,3 +6,6 @@
 172.21.0.1 - - [05/Jun/2026:16:48:37 +0000] "GET / HTTP/1.1" 200 234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0"
 172.21.0.1 - - [05/Jun/2026:16:48:37 +0000] "GET /favicon.ico HTTP/1.1" 200 234 "http://localhost:4001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0"
 172.21.0.1 - - [05/Jun/2026:16:48:53 +0000] "GET / HTTP/1.1" 200 234 "-" "curl/8.18.0"
+172.22.0.1 - - [05/Jun/2026:17:18:54 +0000] "GET / HTTP/1.1" 200 234 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0"
+172.22.0.1 - - [05/Jun/2026:17:18:54 +0000] "GET /favicon.ico HTTP/1.1" 200 234 "http://localhost:4001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 OPR/131.0.0.0"
+172.22.0.1 - - [05/Jun/2026:18:07:29 +0000] "GET / HTTP/1.1" 200 234 "-" "curl/8.18.0"

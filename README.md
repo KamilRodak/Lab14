@@ -1,6 +1,6 @@
 ### Serwer phpMyAdmin powinien być dołączony jednocześnie do obu sieci frontend i backend.
 ---
-Aby serwer phpMyAdmin był dostępny na porcie 6001 z poziomu przeglądarki internetowej na hoście, kontener musi znajdować się w sieci zewnętrznej. Dołączenie do sieci frontend oraz zmapowanie portów w pliku Compose umożliwia routing ruchu od użytkownika zewnętrznego do serwera WWW (Apache), na którym działa aplikacja phpMyAdmin.
+Aby serwer phpMyAdmin był dostępny na porcie 6001 z poziomu przeglądarki internetowej na hoście, kontener musi znajdować się w sieci zewnętrznej. Dołączenie do sieci frontend oraz zmapowanie portów w pliku Compose umożliwia połączenie użytkownika zewnętrznego do serwera Apache, na którym działa aplikacja phpMyAdmin.
 
 Zgodnie z zasadami bezpiecznego projektowania architektur wielokontenerowych, kontener bazy danych mysql znajduje się wyłącznie w odizolowanej sieci backend i nie posiada wystawionych portów na świat zewnętrzny, aby aplikacja phpMyAdmin mogła połączyć się z serwerem MySQL, wysłać zapytanie autoryzacyjne i pozwolić na założenie testowej bazy danych, oba te kontenery muszą dzielić wspólną sieć wewnętrzną.
 
